@@ -1,0 +1,23 @@
+{
+  "id": "product-strategy-council",
+  "name": "Product Strategy Council",
+  "repo": "https://github.com/henryvn27/product-strategy-council",
+  "description": "Business ideation, product idea councils, market opportunity review, feature evaluation, and validation planning.",
+  "category": "strategy",
+  "install": {
+    "git": "git clone https://github.com/henryvn27/product-strategy-council.git"
+  },
+  "verify": "ruby scripts/verify.rb",
+  "dependencies": [],
+  "conflicts": [],
+  "provides": [
+    "business-ideation",
+    "model-council",
+    "council-product-idea",
+    "council-feature-evaluation",
+    "council-market-opportunity",
+    "integration-recommendation"
+  ],
+  "license": "MIT",
+  "source": "Extracted from the manager repo skills into a standalone tool repo."
+}
